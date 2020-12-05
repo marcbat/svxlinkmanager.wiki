@@ -1,3 +1,9 @@
+# Prérequis 
+Le script doit être déposer sur le serveur et la permission d’exécution doit être activée
+```
+chmod 755 UpdateSvxlinkManager.sh
+```
+
 
 ```
 #!/bin/bash
