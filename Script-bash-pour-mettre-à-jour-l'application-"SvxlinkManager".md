@@ -73,8 +73,8 @@ rm -rf  /etc/SvxlinkManager/
 # update the application
 unzip -qq /tmp/svxlinkmanager/$UPDATE_FILENAME -d /etc/
 
-# restore the old user db (to be activated in v1)
-# cp /etc/SvxlinkManager.bak/Spotnik.db /etc/SvxlinkManager/
+# restore the old user db
+cp /etc/SvxlinkManager.bak/Spotnik.db /etc/SvxlinkManager/
 
 # start the application
 sudo systemctl start svxlinkmanager
@@ -86,6 +86,5 @@ fi
 if [ $1 = "clean" ]
 then
 rm -f /tmp/svxlinkmanager/*
-
 fi
 ```
