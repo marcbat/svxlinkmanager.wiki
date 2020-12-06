@@ -17,7 +17,7 @@ chmod 755 UpdateSvxlinkManager.sh
 # UpdateSvxlinkManager.sh checkversion  - get latest application version                        #
 # UpdateSvxlinkManager.sh download      - download the latest version of the application        #
 # UpdateSvxlinkManager.sh update        - download and update to latest application version     #
-# UpdateSvxlinkManager.sh clean         - clean the download temp dir                           #
+# UpdateSvxlinkManager.sh clean         - clean the download temp dir of this script            #
 #################################################################################################
 
 #########################################################
@@ -34,7 +34,7 @@ get_release_info () {
 #############################
 # get latest version number #
 #############################
-if [[ $1 = "checkversion" ]]
+if [ $1 = "checkversion" ]
 then
 get_release_info
 
@@ -45,7 +45,7 @@ fi
 ###########################
 # download latest version #
 ###########################
-if [[ $1 = "download" ]]
+if [ $1 = "download" ]
 then
 get_release_info
 
@@ -55,8 +55,8 @@ fi
 
 ########################################
 # update application to latest version #
-#######################################
-if [[ $1 = "update" ]]
+########################################
+if [ $1 = "update" ]
 then
 get_release_info
 
@@ -64,33 +64,31 @@ get_release_info
 wget -q -N  $LATEST_URL -P /tmp/svxlinkmanager/
 
 # put filename in variable
-UPDATE_FILENAME=$(grep -E "name.*zip" /tmp/svxlinkmanager/latest | cut -d'"' -f4)
+# UPDATE_FILENAME=$(grep -E "name.*zip" /tmp/svxlinkmanager/latest | cut -d'"' -f4)
 
 # stop the application before update it
-systemctl stop svxlinkmanager
+sudo systemctl stop svxlinkmanager
 
-# make a copy "sync" of the application to prevent problems
+# make a backup of the application before update
 rsync -ar /etc/SvxlinkManager/ /etc/SvxlinkManager.bak/
 rm -rf  /etc/SvxlinkManager/
 
 # update the application
 unzip -qq /tmp/svxlinkmanager/$UPDATE_FILENAME -d /etc/
 
-# restore the user db
-cp /etc/SvxlinkManager.bak/Spotnik.db /etc/SvxlinkManager/
+# restore the old user db (to be activated in v1)
+# cp /etc/SvxlinkManager.bak/Spotnik.db /etc/SvxlinkManager/
 
 # start the application
-systemctl start svxlinkmanager
+sudo systemctl start svxlinkmanager
 fi
 
-###########################
-# clean temp files        #
-###########################
-if [[ $1 = "clean" ]]
+##############################################
+# clean temp files downloaded by this script #
+##############################################
+if [ $1 = "clean" ]
 then
-
 rm -f /tmp/svxlinkmanager/*
 
 fi
-
 ```
