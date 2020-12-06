@@ -63,9 +63,6 @@ get_release_info
 # download the update
 wget -q -N  $LATEST_URL -P /tmp/svxlinkmanager/
 
-# put filename in variable
-# UPDATE_FILENAME=$(grep -E "name.*zip" /tmp/svxlinkmanager/latest | cut -d'"' -f4)
-
 # stop the application before update it
 sudo systemctl stop svxlinkmanager
 
