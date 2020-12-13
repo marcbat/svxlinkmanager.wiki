@@ -87,22 +87,23 @@ Le retour doit être :
 
 # Installer SvxlinkManager
 
+**Télécharger le script d'installation :**
 
 wget du script updater de la version courante
 
-Rendre le script téléchargé executable :
+**Rendre le script téléchargé executable :**
 
 `chmod 755` 
 
-lancer le script téléchargé :
+**lancer le script téléchargé :**
 
 `./script.sh download`
 
 `./script.sh update`
 
-Comment lancer SvxlinkManager "as a service"
+**Configuration de l'application pour quelle se lance en mode service :**
 
-
+`https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs`
 
 
 
