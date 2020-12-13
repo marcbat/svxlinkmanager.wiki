@@ -32,7 +32,7 @@ Extension du système de fichier si nécessaire (à documenter)
 
 * `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 * `apt-get install svxlink-serveralsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
-* `apt-get install mc mlocate` (installation de divers packages utiles)
+* `apt-get install mc mlocate` (installation de divers packages utils)
 * `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
 ## Configuration OS nécessaire pour la carte SA818
