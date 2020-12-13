@@ -80,6 +80,12 @@ sleep 1
 echo in > /sys/class/gpio/gpio2/direction
 
 
+# Installer SvxlinkManager
+
+à documenter...
+Comment lancer SvxlinkManager "as a service"
+
+
 
 
 
