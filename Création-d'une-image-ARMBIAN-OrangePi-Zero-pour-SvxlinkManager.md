@@ -39,7 +39,7 @@ Extension du système de fichier si nécessaire (à documenter)
 
 ## Configuration OS nécessaire pour la carte SA818
 
-### Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer la configuration suivante :
+Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer les configurations suivantes :
 
 **Ajouter les entrées suivantes au fichier /etc/rc.local (avant la ligne "exit 0" :**
 
