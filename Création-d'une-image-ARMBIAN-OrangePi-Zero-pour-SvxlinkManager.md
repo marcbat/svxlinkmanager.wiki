@@ -20,7 +20,7 @@ Le mot de passe « root » par défaut de la distribution est « 1234 »
 
 ## Pré-Configuration intégrée à la distribution
 
-Au premier login plusieurs action vous sont demandées :
+### Au premier login plusieurs action vous sont demandées :
 * Choix d’un nouveau mot de passe root 
 * Choisissez vos « locales » > fr_CH.UTF-8 pour la suisse romande
 * [Optionnel] Configurez un autre utilisateur > Ctrl-C pour annuler
@@ -30,24 +30,24 @@ Extension du système de fichier si nécessaire (à documenter)
 
 ## Installation des packages et mise à jour de l'OS
 
-* apt-get update (pour mettre à jour la liste des packages linux disponible dans la distribution)
-* apt-get install svxlink-serveralsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils (installation de divers packages nécessaires)
-* apt-get install mc mlocate (installation de divers packages utiles)
-* apt-get upgrade (pour mettre à jour les packages présents sur la distribution)
+* `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
+* `apt-get install svxlink-serveralsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
+* `apt-get install mc mlocate` (installation de divers packages utiles)
+* `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
 ## Configuration OS nécessaire pour la carte SA818
 
 ### Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer la configuration suivante :
 
-* armbian-config > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
-* reboot
+* `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+* `reboot`
 
 ### Pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :
 
 `readlink /sys/dev/char/4\:66/device/driver`
 
 Le retour doit être :
-../../../../bus/platform/drivers/**dw-apb-uart**
+`../../../../bus/platform/drivers/**dw-apb-uart**`
 
 ### Ajouter les entrée suivante au fichier /etc/rc.local :
 
