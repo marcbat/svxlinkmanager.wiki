@@ -39,17 +39,7 @@ Extension du système de fichier si nécessaire (à documenter)
 
 ### Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer la configuration suivante :
 
-* `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
-* `reboot`
-
-### Pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :
-
-`readlink /sys/dev/char/4\:66/device/driver`
-
-Le retour doit être :
-`../../../../bus/platform/drivers/**dw-apb-uart**`
-
-### Ajouter les entrées suivantes au fichier /etc/rc.local (avant la ligne "exit 0" :
+**Ajouter les entrées suivantes au fichier /etc/rc.local (avant la ligne "exit 0" :**
 
 #Voie radio1 7 = ptt / 10 = squelch
 
@@ -78,6 +68,18 @@ echo "2" > /sys/class/gpio/export
 sleep 1
 
 echo in > /sys/class/gpio/gpio2/direction
+
+**Lancer et faire la configuration suivante :**
+
+* `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+* `reboot`
+
+### Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :
+
+`readlink /sys/dev/char/4\:66/device/driver`
+
+Le retour doit être :
+`../../../../bus/platform/drivers/**dw-apb-uart**`
 
 
 # Installer SvxlinkManager
