@@ -90,7 +90,9 @@ Le retour doit être :
 
 wget du script updater de la version courante
 
-chmod 755 du script téléchargé
+Rendre le script téléchargé executable :
+
+`chmod 755` 
 
 lancer le script téléchargé :
 
