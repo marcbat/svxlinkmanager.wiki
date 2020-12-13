@@ -28,19 +28,56 @@ Au premier login plusieurs action vous sont demandées :
 Extension du système de fichier si nécessaire (à documenter)
 [https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/](https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/)
 
-## Configurations supplémentaires nécessaires
+## Installation des packages et mise à jour de l'OS
 
 * apt-get update (pour mettre à jour la liste des packages linux disponible dans la distribution)
-* apt-get upgrade (pour mettre à jour les packages présents sur la distribution)
 * apt-get install svxlink-serveralsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils (installation de divers packages nécessaires)
 * apt-get install mc mlocate (installation de divers packages utiles)
-* reboot
+* apt-get upgrade (pour mettre à jour les packages présents sur la distribution)
 
 ## Configuration OS nécessaire pour la carte SA818
 
 Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer la configuration suivante :
 
-* armbian-config > entrer dans "System" > "Hardware" > selectioner les options suivantes
+* armbian-config > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+* reboot
+
+Pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :
+
+`readlink /sys/dev/char/4\:66/device/driver`
+
+Le retour doit être :
+../../../../bus/platform/drivers/**dw-apb-uart**
+
+Ajouter les entrée suivante au fichier /etc/rc.local :
+`
+#Voie radio1 7 = ptt / 10 = squelch
+echo "7" > /sys/class/gpio/export
+sleep 1
+echo out > /sys/class/gpio/gpio7/direction
+
+echo "10" > /sys/class/gpio/export
+sleep 1
+echo in > /sys/class/gpio/gpio10/direction
+
+#Voie radio2 6 = ptt / 2 = squelch 
+
+echo "6" > /sys/class/gpio/export
+sleep 1
+echo out > /sys/class/gpio/gpio6/direction
+
+echo "2" > /sys/class/gpio/export
+sleep 1
+echo in > /sys/class/gpio/gpio2/direction
+`
+
+
+
+
+
+
+
+
 
 
 
