@@ -49,7 +49,7 @@ Extension du système de fichier si nécessaire (à documenter)
 Le retour doit être :
 `../../../../bus/platform/drivers/**dw-apb-uart**`
 
-### Ajouter les entrée suivante au fichier /etc/rc.local :
+### Ajouter les entrées suivantes au fichier /etc/rc.local (avant la ligne "exit 0" :
 
 #Voie radio1 7 = ptt / 10 = squelch
 
