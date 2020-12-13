@@ -81,6 +81,7 @@ echo in > /sys/class/gpio/gpio2/direction
 `readlink /sys/dev/char/4\:66/device/driver`
 
 Le retour doit être :
+
 `../../../../bus/platform/drivers/**dw-apb-uart**`
 
 
