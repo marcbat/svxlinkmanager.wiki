@@ -30,7 +30,7 @@ Extension du système de fichier si nécessaire (à documenter)
 
 ## Installation des packages et mise à jour de l'OS
 
-**Lancer les commandes suivantes :**
+Lancer les commandes suivantes :
 
 * `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 * `apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
@@ -76,7 +76,7 @@ echo in > /sys/class/gpio/gpio2/direction
 * `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
 * `reboot`
 
-### Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :
+**Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :**
 
 `readlink /sys/dev/char/4\:66/device/driver`
 
