@@ -87,7 +87,17 @@ Le retour doit être :
 
 # Installer SvxlinkManager
 
-à documenter...
+
+wget du script updater de la version courante
+
+chmod 755 du script téléchargé
+
+lancer le script téléchargé :
+
+`./script.sh download`
+
+`./script.sh update`
+
 Comment lancer SvxlinkManager "as a service"
 
 
