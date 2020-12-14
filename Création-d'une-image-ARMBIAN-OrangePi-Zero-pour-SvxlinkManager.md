@@ -33,8 +33,11 @@ Extension du système de fichier si nécessaire (à documenter)
 Lancer les commandes suivantes :
 
 `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
+
 `apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
+
 `apt-get install mc mlocate` (installation de divers packages utils)
+
 `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
 Désactiver le démarrage automatique de svxlink-server :
