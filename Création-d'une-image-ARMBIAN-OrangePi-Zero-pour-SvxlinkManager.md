@@ -37,6 +37,11 @@ Lancer les commandes suivantes :
 * `apt-get install mc mlocate` (installation de divers packages utils)
 * `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
+Désactiver le démarrage automatique de svxlink-server :
+
+`systemctl disable svxlink`
+
+
 ## Configuration OS nécessaire pour la carte SA818
 
 Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer les configurations suivantes :
