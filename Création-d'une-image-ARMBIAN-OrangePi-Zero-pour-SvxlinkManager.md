@@ -32,10 +32,10 @@ Extension du système de fichier si nécessaire (à documenter)
 
 Lancer les commandes suivantes :
 
-* `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
-* `apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
-* `apt-get install mc mlocate` (installation de divers packages utils)
-* `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
+`apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
+`apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui svxlink-server wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
+`apt-get install mc mlocate` (installation de divers packages utils)
+`apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
 Désactiver le démarrage automatique de svxlink-server :
 
@@ -78,8 +78,8 @@ echo in > /sys/class/gpio/gpio2/direction
 
 **Lancer et faire la configuration suivante :**
 
-* `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
-* `reboot`
+`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+`reboot`
 
 **Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :**
 
