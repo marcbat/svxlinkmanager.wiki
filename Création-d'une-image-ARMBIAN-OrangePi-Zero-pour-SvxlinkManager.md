@@ -112,6 +112,7 @@ wget du script updater de la version courante
 Les erreurs suivantes sont normales :
 
 cp: cannot stat '/etc/SvxlinkManager.bak/Spotnik.db': No such file or directory
+
 Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 
 **Configuration de l'application pour quelle se lance en mode service :**
