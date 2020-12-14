@@ -111,7 +111,7 @@ wget du script updater de la version courante
 
 **Configuration de l'application pour quelle se lance en mode service :**
 
-`https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs`
+[https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs](https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs)
 
 
 
