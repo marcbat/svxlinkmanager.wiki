@@ -123,6 +123,25 @@ Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 
 
 
+# Résolution du problème RX hotspot
+
+Le hotstop n’interprète pas le signal envoyé par un tx externe 
+
+Il manque des choses dans le context Default
+
+Voir warning quand on lance svxlink comme ça depuis la nouvelle image :
+
+svxlink --pidfile=/var/run/svxlink.pid --runasuser=root --config=/etc/SvxlinkManager/SvxlinkConfig/svxlink.current
+
+*** WARNING: Calling deprecated TCL event handler addTimerTickSubcriber.
+             Use addMinuteTickSubscriber instead
+SimplexLogic: Event handler script successfully loaded.
+*** WARNING: Calling deprecated TCL event handler addTimerTickSubcriber.
+             Use addMinuteTickSubscriber instead
+Name.wav file exists!
+*** WARNING: Could not find audio clip "activating" in context "Default"
+
+
 
 
 
