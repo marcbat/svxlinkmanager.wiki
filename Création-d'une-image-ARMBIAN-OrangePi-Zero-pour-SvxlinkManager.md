@@ -144,6 +144,19 @@ Name.wav file exists!
 
 
 
+???
+root@spotnikv4:~# locate Logic.tcl > ancien spotnik
+/etc/SvxlinkManager/SvxlinkConfig/Logic.tcl
+/etc/SvxlinkManager.bak/SvxlinkConfig/Logic.tcl
+/opt/RRFRaptor/Logic.tcl
+/usr/share/svxlink/events.d/Logic.tcl
+/usr/share/svxlink/events.d/RepeaterLogic.tcl
+/usr/share/svxlink/events.d/SimplexLogic.tcl
+/usr/share/svxlink/events.d/local/Logic.tcl
+/usr/src/svxlink-19.09.1/src/svxlink/svxlink/Logic.tcl
+/usr/src/svxlink-19.09.1/src/svxlink/svxlink/RepeaterLogic.tcl
+/usr/src/svxlink-19.09.1/src/svxlink/svxlink/SimplexLogic.tcl
+root@spotnikv4:~# nano /usr/share/svxlink/events.d/SimplexLogic.tcl
 
 
 
