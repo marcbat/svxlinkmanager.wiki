@@ -141,8 +141,11 @@ SimplexLogic: Event handler script successfully loaded.
 Name.wav file exists!
 *** WARNING: Could not find audio clip "activating" in context "Default"
 
+la version svxlink est différante entre la nouvelle et l'ancienne image :
 
+nouvelle SvxLink v1.6.1
 
+ancienne SvxLink v1.7.0
 
 ???
 root@spotnikv4:~# locate Logic.tcl > ancien spotnik
