@@ -162,6 +162,16 @@ root@spotnikv4:~# locate Logic.tcl > ancien spotnik
 root@spotnikv4:~# nano /usr/share/svxlink/events.d/SimplexLogic.tcl
 
 
+# Recherches avec Marc 20.12.2020
+
+/etc/modprobe.d/alsa.conf
+# copy to /etc/modprobe.d/
+# It is force set the number 0 for index alsa loop
+options snd-aloop index=1
+
+
+/etc/modules-load.d/modules.conf > add snd-aloop
+
 
 
 
