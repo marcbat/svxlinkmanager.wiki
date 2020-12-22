@@ -81,7 +81,8 @@ echo in > /sys/class/gpio/gpio2/direction
 
 **Lancer et faire la configuration suivante :**
 
-`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3, (wl-gpio ajouté nat pour test le 22.12.2020)
+`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+
 `reboot`
 
 **Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :**
