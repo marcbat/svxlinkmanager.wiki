@@ -16,12 +16,12 @@ Sur cette première vue s'affiche un résumé des salons configurés.
 
 Dans cette vue, vous pourrez configurer la configuration à un nouveau Svxlink reflector.
 
-* Nom du salon : Le nom du salon s'afficher dans le menu déroulant de la page d'accueil. Choisissez un nom unique pour vous retrouver plus facilement.
-* Annonce vocale: Fournissez un fichier son, au format .wav, qui sera joué lors de la connexion au Svxlink reflector.
-* Adresse du reflector: L'adresse internet, sans le port, du Svxlink reflector.
-* Port: Le port sur lequel est exposé le Svxlink reflector. En général, il s'agit du port 5300.
-* Indicatif annoncé: Il s'agit de l'indicatif qui sera annoncé vocalement, à interval régulier, par svxlink.
-* Utilisateur svxlinkreflector: Le nom d'utilisateur qui sera utilisé pour vous connecter au Svxlink reflector. C'est aussi le nom qui s'affichera sur la page d'accueil dans la liste des noeuds connectés. 
-* Mot de passe: Le mot de passe utilisé pour vous connecter au Svxlink reflector. Il sera utilisé en combinaison avec l'utilisateur Svxlink reflector.
-* Salon par défaut: Si coché, ce salon sera celui vers lequel reviendront les salons temporisés.
-* Temporisé: Si coché, le salon basculera automatiquement vers le salon par défaut si aucun noeud ne passe en émission durant 3 minutes. 
+* **Nom du salon**: Le nom du salon s'afficher dans le menu déroulant de la page d'accueil. Choisissez un nom unique pour vous retrouver plus facilement.
+* **Annonce vocale**: Fournissez un fichier son, au format .wav, qui sera joué lors de la connexion au Svxlink reflector.
+* **Adresse du reflector**: L'adresse internet, sans le port, du Svxlink reflector.
+* **Port**: Le port sur lequel est exposé le Svxlink reflector. En général, il s'agit du port 5300.
+* **Indicatif annoncé**: Il s'agit de l'indicatif qui sera annoncé vocalement, à interval régulier, par svxlink.
+* **Utilisateur svxlinkreflector**: Le nom d'utilisateur qui sera utilisé pour vous connecter au Svxlink reflector. C'est aussi le nom qui s'affichera sur la page d'accueil dans la liste des noeuds connectés. 
+* **Mot de passe**: Le mot de passe utilisé pour vous connecter au Svxlink reflector. Il sera utilisé en combinaison avec l'utilisateur Svxlink reflector.
+* **Salon par défaut**: Si coché, ce salon sera celui vers lequel reviendront les salons temporisés.
+* **Temporisé**: Si coché, le salon basculera automatiquement vers le salon par défaut si aucun noeud ne passe en émission durant 3 minutes. 
