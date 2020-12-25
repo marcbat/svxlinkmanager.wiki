@@ -2,7 +2,7 @@ La page d'accueil de SvxlinkManager vous permet de choisir le reflector ou la co
 
 Vous pouvez également vous déconnecter totalement de Svxlink.
 
-Sur cette page, vous pouvez également suivre l’activité de la connexion courante.
+Sur cette page, vous pouvez suivre l’activitédu salon courant.
 
 ![](https://github.com/marcbat/svxlinkmanager/wiki/images/Accueil.png)
 
