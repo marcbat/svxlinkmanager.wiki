@@ -14,7 +14,7 @@ Sur cette première vue s'affiche un résumé des salons configurés.
 
 ![](https://github.com/marcbat/svxlinkmanager/wiki/images/SalonCreate.png)
 
-Dans cette vue, vous pourrez configurer la configuration à un nouveau Svxlink reflector.
+Dans cette vue, vous pourrez indiquer la configuration d'un nouveau Svxlink reflector.
 
 * **Nom du salon**: Le nom du salon s'afficher dans le menu déroulant de la page d'accueil. Choisissez un nom unique pour vous retrouver plus facilement.
 * **Annonce vocale**: Fournissez un fichier son, au format .wav, qui sera joué lors de la connexion au Svxlink reflector.
