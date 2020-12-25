@@ -10,7 +10,7 @@ Sur cette première vue s'affiche un résumé des salons configurés.
 
 ![](https://github.com/marcbat/svxlinkmanager/wiki/images/TimerIcon.png) Indique que le salon est temporisé. Il retournera au salon par défaut après une période d'inactivité de 3 minutes. Par activité, il faut comprendre: aucun noeud n'est passé en émission.
 
-##Créer un salon
+## Créer un salon
 
 ![](https://github.com/marcbat/svxlinkmanager/wiki/images/SalonCreate.png)
 
