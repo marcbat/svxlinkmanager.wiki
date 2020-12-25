@@ -4,7 +4,7 @@ Vous pouvez également vous déconnecter totalement de Svxlink.
 
 Sur cette page, vous pouvez également suivre l’activité de la connexion courante.
 
-![](https://github.com/marcbat/svxlinkmanager/wiki/images/Accueil.PNG)
+![](https://github.com/marcbat/svxlinkmanager/wiki/images/Accueil.png)
 
 1.	Le call de la station en émission
 2.	La liste des Salons et Echolink configurés
