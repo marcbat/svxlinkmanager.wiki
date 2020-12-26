@@ -4,6 +4,7 @@
 <li><a href="#accueil">Accueil</a></li>
 <li><a href="#salons">Salons</a></li>
 <li><a href="#echolink">Echolink</a></li>
+<li><a href="#radio">Profil radio</a></li>
 </ul>
 
 # Accueil <a id="accueil"></a>
@@ -70,3 +71,9 @@ A l'aide de ce formulaire, vous pouvez enregistrer une nouvelle configuration Ec
 * **Emplacement géographique**: L'emplacement géographique du link
 * **Description**: Une description simple du link
 
+## Profil Radio <a id="radio"></a>
+
+Cette vue affiche les différentes configurations radio préenregistrée. Pour rendre active une configuration radio, cliquez simplement sur "Appliquer".
+Si vous utilisez un Spotnik Delta, équipé d'un module SA818, la configuration est appliquée aussi au niveau du module.
+
+![](https://github.com/marcbat/svxlinkmanager/wiki/images/Radio.png)
