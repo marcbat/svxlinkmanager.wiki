@@ -7,7 +7,7 @@
 
 # Accueil <a id="accueil"></a>
 
-La page d'accueil de SvxlinkManager vous permet de choisir le reflector ou la configuration Echolink à laquelle se connecter. Elle liste la totalité des « Salons » Svxlink et Echolink configurés.
+La page **Accueil** de SvxlinkManager vous permet de choisir le reflector ou la configuration Echolink à laquelle se connecter. Elle liste la totalité des « Salons » Svxlink et Echolink configurés.
 
 Vous pouvez également vous déconnecter totalement de Svxlink.
 
@@ -21,7 +21,7 @@ Sur cette page, vous pouvez suivre l’activité du salon courant.
 
 # Salons <a id="salons"></a>
 
-Sur la page Salons, vous pourrez liste, ajouter et modifier les connexions au Svxlink reflector.
+Sur la page **Salons**, vous pourrez parcourir, ajouter et modifier les connexions au Svxlink reflector.
 
 ## Voir les salons
 
@@ -48,3 +48,22 @@ Dans cette vue, vous pourrez indiquer la configuration d'un nouveau Svxlink refl
 * **Mot de passe**: Le mot de passe utilisé pour vous connecter au Svxlink reflector. Il sera utilisé en combinaison avec l'utilisateur Svxlink reflector.
 * **Salon par défaut**: Si coché, ce salon sera celui vers lequel reviendront les salons temporisés.
 * **Temporisé**: Si coché, le salon basculera automatiquement vers le salon par défaut si aucun noeud ne passe en émission durant 3 minutes. 
+
+## Echolink
+
+La page **Echolink** liste des différentes configurations Echolink enregistrées. Par défaut, le nom de la configuration, le Call et l'adresse du serveur sont visibles dans la liste. Les configurations Echolink seront disponibles directement dans le menu déroulant de la page <a href="#accueil">Accueil</a>
+
+## Créer un nouvelle configuration
+
+A l'aide de ce formulaire, vous pouvez enregistrer une nouvelle configuration Echolink. 
+
+* **Nom du link**: Nom de la configuration. Ce nom sera utilisé dans le menu déroulant de la page d'accueil.
+* **Annonce vocale**: Fournissez un fichier son, au format .wav, qui sera joué lors de l'activation de la configuration Echolink.
+* **Adresse du serveur**: L'adresse internet du serveur Echolink
+* **Nombre de connexion maximum**: Le nombre de link pouvant se connecter simultanément.
+* **Indicatif**: Le Call du link Echolink
+* **Mot de passe**: Mot de passe associé au Call
+* **Nom du Sysop**: Nom du responsable technique du link
+* **Emplacement géographique**: L'emplacement géographique du link
+* **Description**: Une description simple du link
+
