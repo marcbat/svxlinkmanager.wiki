@@ -54,6 +54,8 @@ Dans cette vue, vous pourrez indiquer la configuration d'un nouveau Svxlink refl
 
 La page **Echolink** liste des différentes configurations Echolink enregistrées. Par défaut, le nom de la configuration, le Call et l'adresse du serveur sont visibles dans la liste. Les configurations Echolink seront disponibles directement dans le menu déroulant de la page <a href="#accueil">Accueil</a>
 
+![](https://github.com/marcbat/svxlinkmanager/wiki/images/Echolink.png)
+
 ## Créer un nouvelle configuration
 
 A l'aide de ce formulaire, vous pouvez enregistrer une nouvelle configuration Echolink. 
