@@ -3,6 +3,7 @@
 <ul>
 <li><a href="#accueil">Accueil</a></li>
 <li><a href="#salons">Salons</a></li>
+<li><a href="#echolink">Echolink</a></li>
 </ul>
 
 # Accueil <a id="accueil"></a>
@@ -49,7 +50,7 @@ Dans cette vue, vous pourrez indiquer la configuration d'un nouveau Svxlink refl
 * **Salon par défaut**: Si coché, ce salon sera celui vers lequel reviendront les salons temporisés.
 * **Temporisé**: Si coché, le salon basculera automatiquement vers le salon par défaut si aucun noeud ne passe en émission durant 3 minutes. 
 
-## Echolink
+## Echolink <a id="echolink"></a>
 
 La page **Echolink** liste des différentes configurations Echolink enregistrées. Par défaut, le nom de la configuration, le Call et l'adresse du serveur sont visibles dans la liste. Les configurations Echolink seront disponibles directement dans le menu déroulant de la page <a href="#accueil">Accueil</a>
 
