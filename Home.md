@@ -5,6 +5,8 @@
 <li><a href="#salons">Salons</a></li>
 <li><a href="#echolink">Echolink</a></li>
 <li><a href="#radio">Profil radio</a></li>
+<li><a href="#wifi">Wifi</a></li>
+<li><a href="#update">Mise à jour</a></li>
 </ul>
 
 # Accueil <a id="accueil"></a>
@@ -77,3 +79,15 @@ Cette vue affiche les différentes configurations radio préenregistrée. Pour r
 Si vous utilisez un Spotnik Delta, équipé d'un module SA818, la configuration est appliquée aussi au niveau du module.
 
 ![](https://github.com/marcbat/svxlinkmanager/wiki/images/Radio.png)
+
+## Wifi <a id="wifi"></a>
+
+La page **Wifi** affiche la liste de tous les points d'accès à portée. Vous pouvez configurer plusieurs points d'accès. Le wifi de chez vous et votre portable par exemple.
+
+![](https://github.com/marcbat/svxlinkmanager/wiki/images/Wifi.png)
+
+## Mise à jour <a id="update"></a>
+
+A l'aide de la page **Mise à jour**, vous avez la possibilité de mettre à jour l'application. Vous pouvez aussi, si vous le voulez, télécharger les pré versions avant qu'elles soient officiellement disponibles.
+
+![](https://github.com/marcbat/svxlinkmanager/wiki/images/Update.png)
