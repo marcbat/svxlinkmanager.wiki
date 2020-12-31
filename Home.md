@@ -43,8 +43,8 @@ Sur cette première vue s'affiche un résumé des salons configurés.
 
 Dans cette vue, vous pourrez indiquer la configuration d'un nouveau Svxlink reflector.
 
-* **Nom du salon**: Le nom du salon s'afficher dans le menu déroulant de la page d'accueil. Choisissez un nom unique pour vous retrouver plus facilement.
-* **Annonce vocale**: Fournissez un fichier son, au format .wav, qui sera joué lors de la connexion au Svxlink reflector.
+* **Nom du salon**: Le nom du salon s'affiche dans le menu déroulant de la page d'accueil. Choisissez un nom unique pour vous retrouver plus facilement.
+* **Annonce vocale**: Choisissez un fichier son, au format .wav, qui sera joué lors de la connexion au Svxlink reflector.
 * **Adresse du reflector**: L'adresse internet, sans le port, du Svxlink reflector.
 * **Port**: Le port sur lequel est exposé le Svxlink reflector. En général, il s'agit du port 5300.
 * **Indicatif annoncé**: Il s'agit de l'indicatif qui sera annoncé vocalement, à interval régulier, par svxlink.
@@ -65,13 +65,13 @@ A l'aide de ce formulaire, vous pouvez enregistrer une nouvelle configuration Ec
 
 * **Nom du link**: Nom de la configuration. Ce nom sera utilisé dans le menu déroulant de la page d'accueil.
 * **Annonce vocale**: Fournissez un fichier son, au format .wav, qui sera joué lors de l'activation de la configuration Echolink.
-* **Adresse du serveur**: L'adresse internet du serveur Echolink
+* **Adresse du serveur**: L'adresse internet du serveur Echolink.
 * **Nombre de connexion maximum**: Le nombre de link pouvant se connecter simultanément.
-* **Indicatif**: Le Call du link Echolink
-* **Mot de passe**: Mot de passe associé au Call
-* **Nom du Sysop**: Nom du responsable technique du link
-* **Emplacement géographique**: L'emplacement géographique du link
-* **Description**: Une description simple du link
+* **Indicatif**: Le Call du link Echolink.
+* **Mot de passe**: Mot de passe associé au Call.
+* **Nom du Sysop**: Nom du responsable technique du link.
+* **Emplacement géographique**: L'emplacement géographique du link.
+* **Description**: Une description simple du link.
 
 ## Profil Radio <a id="radio"></a>
 
