@@ -1,6 +1,7 @@
 # Documentation
 
 <ul>
+<li><a href="#install">Installation et premier démarrage</a></li>
 <li><a href="#accueil">Accueil</a></li>
 <li><a href="#salons">Salons</a></li>
 <li><a href="#echolink">Echolink</a></li>
@@ -8,6 +9,18 @@
 <li><a href="#wifi">Wifi</a></li>
 <li><a href="#update">Mise à jour</a></li>
 </ul>
+
+# Installation et premier démarrage <a id="install"></a>
+
+Le plus simple pour tester SvxlinkManager est de télécharger une image clé en main. 
+Pour faire cela, rendez vous sur la page de la dernière [release](https://github.com/marcbat/svxlinkmanager/releases/latest)
+
+Télécharger le fichier svxlinkmanager-x.x.x.img.7z, décompressez le et installer le sur une carte SD. Une carte de 4Gb et suffisante.
+Cette image a été réalisée sur la base d'une image Spotnik 3.1. pour vous y connecter par SSH et root, vous pouvez utiliser le mot de passe spotnik.
+
+Pour vous connecter à SvxlinkManager, il vous suffit d'utiliser un navigateur et de saisir l'adresse IP de votre svxlink.
+
+Une fois sur la page de connexion, vous devez utiliser admin@svxlinkmanager.com comme utilisateur et Pa$$w0rd comme mot de passe.
 
 # Accueil <a id="accueil"></a>
 
