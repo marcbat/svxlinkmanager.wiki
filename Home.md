@@ -22,6 +22,8 @@ Pour vous connecter à SvxlinkManager, il vous suffit d'utiliser un navigateur e
 
 Une fois sur la page de connexion, vous devez utiliser admin@svxlinkmanager.com comme utilisateur et Pa$$w0rd comme mot de passe.
 
+Par défaut, les salons sont configurés avec le call (CH) SVX4LINK H. Vous devez impérativement le changer dans la section Salons.
+
 # Accueil <a id="accueil"></a>
 
 La page **Accueil** de SvxlinkManager vous permet de choisir le reflector ou la configuration Echolink à laquelle se connecter. Elle liste la totalité des « Salons » Svxlink et Echolink configurés.
