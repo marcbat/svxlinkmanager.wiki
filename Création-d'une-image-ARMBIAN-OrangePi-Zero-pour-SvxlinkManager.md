@@ -91,7 +91,8 @@ Le retour doit être :
 
 `../../../../bus/platform/drivers/**dw-apb-uart**`
 
-Lancer l'utilitaire alsamixer pour régler la carte son
+**Lancer l'utilitaire alsamixer pour régler la carte son**
+
 
 
 
