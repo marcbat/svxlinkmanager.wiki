@@ -22,7 +22,7 @@ Le mot de passe « root » par défaut de la distribution est « 1234 »
 
 ### Au premier login plusieurs action vous sont demandées :
 * Choix d’un nouveau mot de passe root 
-* Choisissez vos « locales » > fr_CH.UTF-8 pour la suisse romande
+* Choisir le Shell par défaut (Bash)
 * [Optionnel] Configurez un autre utilisateur > Ctrl-C pour annuler
 
 Extension du système de fichier si nécessaire (à documenter)
@@ -34,9 +34,7 @@ Lancer les commandes suivantes :
 
 `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 
-`apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils` (installation de divers packages nécessaires)
-
-`apt-get install mc mlocate` (installation de divers packages utils)
+`apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils mc mlocate` (installation de divers packages nécessaires)
 
 `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
@@ -92,6 +90,9 @@ echo in > /sys/class/gpio/gpio2/direction
 Le retour doit être :
 
 `../../../../bus/platform/drivers/**dw-apb-uart**`
+
+Lancer l'utilitaire alsamixer pour régler la carte son
+
 
 
 # Installer SvxlinkManager
