@@ -93,7 +93,29 @@ Le retour doit être :
 
 **Lancer l'utilitaire alsamixer pour régler la carte son**
 
-![](C:\AlsaParam.png)
+Uploader printscreen
+
+** Customization **
+
+## Modifier le banner de login SSH dans : 
+
+/etc/update-motd.d/10-armbian-header
+
+Remplacer :
+
+`TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi/' | sed 's/NanoPi/NPi/' | sed 's/Banana Pi/BPi/')`
+
+Par : 
+
+`TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
+
+
+
+
+
+
+
+
 
 
 # Installer SvxlinkManager
