@@ -3,7 +3,7 @@
 # Télécharger l'image armbian
 
 [https://mirrors.netix.net/armbian/dl/orangepizero/archive/](https://mirrors.netix.net/armbian/dl/orangepizero/archive/)
-Image « Orangepizero_buster_current » (préférer l'image au format img.xz car elle est compressée)
+Image « Orangepizero_bionic_current » (format img.xz compressée)
 
 # Graver l’image sur une carte SD
 
@@ -93,7 +93,7 @@ Le retour doit être :
 
 **Lancer l'utilitaire alsamixer pour régler la carte son**
 
-
+![](C:\AlsaParam.png)
 
 
 # Installer SvxlinkManager
