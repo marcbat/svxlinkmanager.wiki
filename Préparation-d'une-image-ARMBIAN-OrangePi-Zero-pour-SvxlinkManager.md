@@ -42,7 +42,6 @@ Désactiver le démarrage automatique de svxlink-server :
 
 `systemctl disable svxlink`
 
-
 ## Configuration OS nécessaire pour la carte SA818
 
 Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer les configurations suivantes :
@@ -76,6 +75,12 @@ echo "2" > /sys/class/gpio/export
 sleep 1
 
 echo in > /sys/class/gpio/gpio2/direction
+
+**Définir le hostname du serveur :**
+
+hostnamectl set-hostname SvxlinkManager
+
+Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero par SvxlinkManager)
 
 **Lancer et faire la configuration suivante :**
 
