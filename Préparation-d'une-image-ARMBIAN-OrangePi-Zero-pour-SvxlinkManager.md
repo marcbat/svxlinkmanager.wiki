@@ -114,6 +114,10 @@ Par :
 
 `TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
 
+**Créer le fichier temoin de l'image :**
+
+/etc/SvMa
+13.02.2021 Version 1.0
 
 # Installer SvxlinkManager
 
@@ -140,3 +144,5 @@ Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 **Configuration de l'application pour quelle se lance en mode service :**
 
 [https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs](https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs)
+
+**Avant l'étape de création de l'image supprimer la base de données**
