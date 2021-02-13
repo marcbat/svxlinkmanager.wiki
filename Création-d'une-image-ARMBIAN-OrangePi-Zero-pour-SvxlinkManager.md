@@ -95,7 +95,7 @@ Le retour doit être :
 
 Uploader printscreen
 
-# Customization
+## Customization
 
 **Modifier le banner de login SSH dans :**
 
