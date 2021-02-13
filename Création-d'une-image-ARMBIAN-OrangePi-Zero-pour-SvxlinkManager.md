@@ -97,7 +97,7 @@ Uploader printscreen
 
 ## Customization
 
-**Modifier le banner de login SSH dans :**
+**Modifier le banner de login SSH :**
 
 /etc/update-motd.d/10-armbian-header
 
