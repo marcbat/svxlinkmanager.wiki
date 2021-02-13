@@ -95,9 +95,9 @@ Le retour doit être :
 
 Uploader printscreen
 
-**Customization**
+# Customization
 
-## Modifier le banner de login SSH dans : 
+**Modifier le banner de login SSH dans :**
 
 /etc/update-motd.d/10-armbian-header
 
@@ -110,21 +110,13 @@ Par :
 `TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
 
 
-
-
-
-
-
-
-
-
 # Installer SvxlinkManager
 
 **Télécharger le script d'installation :**
 
-wget du script updater de la version courante
+wget du script update de la version courante
 
-**Rendre le script téléchargé executable :**
+**Rendre le script téléchargé exécutable :**
 
 `chmod 755` 
 
