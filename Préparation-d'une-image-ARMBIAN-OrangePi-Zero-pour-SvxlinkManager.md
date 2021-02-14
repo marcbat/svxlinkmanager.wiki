@@ -44,6 +44,8 @@ Désactiver le démarrage automatique de svxlink-server :
 
 `systemctl disable svxlink`
 
+**Copier les sons svxlink Français :**
+
 
 ## Configuration OS nécessaire pour la carte SA818
 
