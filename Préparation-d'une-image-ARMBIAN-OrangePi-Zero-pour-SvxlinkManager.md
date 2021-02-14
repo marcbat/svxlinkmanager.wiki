@@ -25,6 +25,8 @@ Le mot de passe « root » par défaut de la distribution est « 1234 »
 * Choisir le Shell par défaut (Bash)
 * [Optionnel] Configurez un autre utilisateur > Ctrl-C pour annuler
 
+
+
 Extension du système de fichier si nécessaire (à documenter)
 [https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/](https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/)
 
@@ -41,6 +43,16 @@ Lancer les commandes suivantes :
 Désactiver le démarrage automatique de svxlink-server :
 
 `systemctl disable svxlink`
+
+Configurer le timezone (europe/zurich) :
+
+dpkg-reconfigure tzdata
+
+Configurer les locales (fr.FR.UTF8) :
+
+locale-gen fr_FR.UTF-8
+
+update-locale LANG=fr_FR.UTF-8
 
 ## Configuration OS nécessaire pour la carte SA818
 
