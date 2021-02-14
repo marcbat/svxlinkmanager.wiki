@@ -44,15 +44,6 @@ Désactiver le démarrage automatique de svxlink-server :
 
 `systemctl disable svxlink`
 
-Configurer le timezone (europe/zurich) :
-
-dpkg-reconfigure tzdata
-
-Configurer les locales (fr.FR.UTF8) :
-
-locale-gen fr_FR.UTF-8
-
-update-locale LANG=fr_FR.UTF-8
 
 ## Configuration OS nécessaire pour la carte SA818
 
@@ -93,6 +84,17 @@ echo in > /sys/class/gpio/gpio2/direction
 hostnamectl set-hostname SvxlinkManager
 
 Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero par SvxlinkManager)
+
+**Configurer le timezone (europe/zurich) :**
+
+`dpkg-reconfigure tzdata`
+
+**Configurer les locales (fr.FR.UTF8) :**
+
+`locale-gen fr_FR.UTF-8`
+
+`update-locale LANG=fr_FR.UTF-8`
+
 
 **Lancer et faire la configuration suivante :**
 
