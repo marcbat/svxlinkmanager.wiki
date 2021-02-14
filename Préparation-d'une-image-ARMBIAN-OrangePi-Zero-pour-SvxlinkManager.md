@@ -133,6 +133,7 @@ Par :
 **Créer le fichier temoin de l'image :**
 
 /etc/SvMa
+
 13.02.2021 Version 1.0
 
 # Installer SvxlinkManager
@@ -162,3 +163,28 @@ Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 [https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs](https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs)
 
 **Avant l'étape de création de l'image supprimer la base de données**
+
+# Créer le fichier img (en cours de rédation) :
+
+dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress
+
+losetup -f -P disk.img
+
+losetup -l >>>>> pour trouver le loop utilisé
+
+mount /dev/loop5p1 /mnt/mypartition
+
+
+parted /dev/loop5
+
+resize2fs /dev/loop5p1
+
+umount /dev/loop5p1
+
+losetup -d /dev/loop5
+
+
+truncate -s 5200M disk.img >>>> diminuer la taille du fichier
+
+
+xz -z disk.img
