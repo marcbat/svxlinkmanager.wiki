@@ -164,7 +164,7 @@ Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 
 **Avant l'étape de création de l'image supprimer la base de données**
 
-# Créer le fichier img (en cours de rédation) :
+# Créer le fichier img (en cours de rédaction) :
 
 dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress
 
