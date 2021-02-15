@@ -85,9 +85,9 @@ Par :
 
 /etc/SvMa
 
-13.02.2021 Version 1.0 - Mise en place nouvelle image
+13.02.2021 Version 1.0.0 - Mise en place nouvelle image
 
-15.02.2021 Version 1.0.1 - Diverses corrections - tz serveur + hostname + locales + svxlink sounds
+15.02.2021 Version 1.1.0 - Diverses corrections - set timezone, hostname, locales + add svxlink sounds + change default password
 
 
 ## Configuration OS nécessaire pour la carte SA818
