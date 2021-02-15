@@ -183,10 +183,17 @@ losetup -f -P disk.img >>>> pour attacher le fichier img à un dev loop
 
 losetup -l >>>>> pour trouver le loop utilisé
 
-mount /dev/loop5p1 /mnt/mypartition >>> adapter le dev à la valeur observer après la commande précédente
 
+Adapter les dev à la valeur observée à la commande précédente :
+
+mount /dev/loop5p1 /mnt/mypartition 
 
 parted /dev/loop5
+
+resizepart 1 >> Dans parted
+
+Définir la nouvelle taille de la partition > dans parted (7GB)
+
 
 resize2fs /dev/loop5p1
 
