@@ -174,13 +174,16 @@ s'assurer que la base de données est bien initialisée de manière générique 
 
 # Créer le fichier img (en cours de rédaction) :
 
+**Création du fichier img**
+
 dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress
 
-losetup -f -P disk.img
+
+losetup -f -P disk.img >>>> pour attacher le fichier img à un dev loop
 
 losetup -l >>>>> pour trouver le loop utilisé
 
-mount /dev/loop5p1 /mnt/mypartition
+mount /dev/loop5p1 /mnt/mypartition >>> adapter le dev à la valeur observer après la commande précédente
 
 
 parted /dev/loop5
