@@ -30,7 +30,8 @@ Le mot de passe « root » par défaut de la distribution est « 1234 »
 Extension du système de fichier si nécessaire (à documenter)
 [https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/](https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/)
 
-## Installation des packages et mise à jour de l'OS
+## Installation des package, mise à jour de l'OS et customization
+
 
 Lancer les commandes suivantes :
 
@@ -45,6 +46,47 @@ Désactiver le démarrage automatique de svxlink-server :
 `systemctl disable svxlink`
 
 **Copier les sons svxlink Français :**
+
+
+**Définir le hostname du serveur :**
+
+hostnamectl set-hostname SvxlinkManager
+
+Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero par SvxlinkManager)
+
+**Configurer le timezone (europe/zurich) :**
+
+`dpkg-reconfigure tzdata`
+
+**Configurer les locales (fr.FR.UTF8) :**
+
+`locale-gen fr_FR.UTF-8`
+
+`update-locale LANG=fr_FR.UTF-8`
+
+**Lancer l'utilitaire alsamixer pour régler la carte son**
+
+Uploader printscreen
+
+
+**Modifier le banner de login SSH :**
+
+/etc/update-motd.d/10-armbian-header
+
+Remplacer :
+
+`TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi/' | sed 's/NanoPi/NPi/' | sed 's/Banana Pi/BPi/')`
+
+Par : 
+
+`TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
+
+**Créer le fichier temoin de l'image :**
+
+/etc/SvMa
+
+13.02.2021 Version 1.0
+
 
 
 ## Configuration OS nécessaire pour la carte SA818
@@ -81,23 +123,6 @@ sleep 1
 
 echo in > /sys/class/gpio/gpio2/direction
 
-**Définir le hostname du serveur :**
-
-hostnamectl set-hostname SvxlinkManager
-
-Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero par SvxlinkManager)
-
-**Configurer le timezone (europe/zurich) :**
-
-`dpkg-reconfigure tzdata`
-
-**Configurer les locales (fr.FR.UTF8) :**
-
-`locale-gen fr_FR.UTF-8`
-
-`update-locale LANG=fr_FR.UTF-8`
-
-
 **Lancer et faire la configuration suivante :**
 
 `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
@@ -112,29 +137,6 @@ Le retour doit être :
 
 `../../../../bus/platform/drivers/**dw-apb-uart**`
 
-**Lancer l'utilitaire alsamixer pour régler la carte son**
-
-Uploader printscreen
-
-## Customization
-
-**Modifier le banner de login SSH :**
-
-/etc/update-motd.d/10-armbian-header
-
-Remplacer :
-
-`TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi/' | sed 's/NanoPi/NPi/' | sed 's/Banana Pi/BPi/')`
-
-Par : 
-
-`TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
-
-**Créer le fichier temoin de l'image :**
-
-/etc/SvMa
-
-13.02.2021 Version 1.0
 
 # Installer SvxlinkManager
 
