@@ -165,7 +165,7 @@ Failed to restart svxlinkmanager.service: Unit svxlinkmanager.service not found
 
 [https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs](https://github.com/marcbat/svxlinkmanager/wiki/Installation-du-service-et-suivi-des-logs)
 
-**Avant l'étape de création de l'image** :
+# Avant l'étape de création de l'image
 
 s'assurer que la base de données est bien initialisée de manière générique (stop service, del db, start service
 
