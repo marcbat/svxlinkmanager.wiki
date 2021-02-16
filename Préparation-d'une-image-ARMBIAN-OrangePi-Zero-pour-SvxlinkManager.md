@@ -186,7 +186,9 @@ losetup -l >>>>> pour trouver le loop utilisé
 
 Adapter les dev à la valeur observée à la commande précédente :
 
-mount /dev/loop5p1 /mnt/mypartition 
+partprobe /dev/loop5
+
+------mount /dev/loop5p1 /mnt/mypartition 
 
 parted /dev/loop5
 
@@ -195,14 +197,14 @@ resizepart 1 >> Dans parted
 Définir la nouvelle taille de la partition > dans parted (7GB)
 
 
-resize2fs /dev/loop5p1
+-------resize2fs /dev/loop5p1
 
-umount /dev/loop5p1
+-------umount /dev/loop5p1
 
 losetup -d /dev/loop5
 
 
-truncate -s 5200M disk.img >>>> diminuer la taille du fichier
+truncate -s 7600M disk.img >>>> diminuer la taille du fichier
 
 
 xz -z disk.img
