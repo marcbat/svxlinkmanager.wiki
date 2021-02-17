@@ -170,6 +170,7 @@ s'assurer que la base de données est bien initialisée de manière générique 
 
 `history -c` pour effacer l'historique des commandes bash
 
+Clean des fichiers téléchargés pendant la création de l'image
 
 # Créer le fichier img (en cours de rédaction) :
 
