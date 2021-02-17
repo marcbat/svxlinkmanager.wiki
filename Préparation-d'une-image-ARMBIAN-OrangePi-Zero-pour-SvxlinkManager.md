@@ -64,33 +64,7 @@ Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero pa
 
 `update-locale LANG=fr_FR.UTF-8`
 
-**Lancer l'utilitaire alsamixer pour régler la carte son**
-
-Uploader printscreen
-
-
-**Modifier le banner de login SSH :**
-
-/etc/update-motd.d/10-armbian-header
-
-Remplacer :
-
-`TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi/' | sed 's/NanoPi/NPi/' | sed 's/Banana Pi/BPi/')`
-
-Par : 
-
-`TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
-
-**Créer le fichier temoin de l'image :**
-
-/etc/SvMa
-
-13.02.2021 Version 1.0.0 - Mise en place nouvelle image
-
-15.02.2021 Version 1.1.0 - Diverses corrections - set timezone, hostname, locales + add svxlink sounds + change default password
-
-
-## Configuration OS nécessaire pour la carte SA818
+### Configuration OS nécessaire pour la carte SA818 et la carte son
 
 Afin que la carte SA818 soit vue correctement par SvxlinkManager il faut effectuer les configurations suivantes :
 
@@ -137,6 +111,31 @@ echo in > /sys/class/gpio/gpio2/direction
 Le retour doit être :
 
 `../../../../bus/platform/drivers/**dw-apb-uart**`
+
+**Lancer l'utilitaire alsamixer pour régler la carte son**
+
+Uploader printscreen
+
+
+**Modifier le banner de login SSH :**
+
+/etc/update-motd.d/10-armbian-header
+
+Remplacer :
+
+`TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi/' | sed 's/NanoPi/NPi/' | sed 's/Banana Pi/BPi/')`
+
+Par : 
+
+`TERM=linux toilet -f standard -F metal $(echo SvxlinkManager)`
+
+**Créer le fichier temoin de l'image :**
+
+/etc/SvMa
+
+13.02.2021 Version 1.0.0 - Mise en place nouvelle image
+
+17.02.2021 Version 1.1.0 - Diverses corrections - set timezone, hostname, locales + add svxlink sounds + change default password
 
 
 # Installer SvxlinkManager
