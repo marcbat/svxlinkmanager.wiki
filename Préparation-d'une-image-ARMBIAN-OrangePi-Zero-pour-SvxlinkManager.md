@@ -177,33 +177,4 @@ s'assurer que la base de données est bien initialisée de manière générique 
 
 dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress
 
-
-losetup -f -P disk.img >>>> pour attacher le fichier img à un dev loop
-
-losetup -l >>>>> pour trouver le loop utilisé
-
-
-Adapter les dev à la valeur observée à la commande précédente :
-
-partprobe /dev/loop5
-
-------mount /dev/loop5p1 /mnt/mypartition 
-
-parted /dev/loop5
-
-resizepart 1 >> Dans parted
-
-Définir la nouvelle taille de la partition > dans parted (7GB)
-
-
--------resize2fs /dev/loop5p1
-
--------umount /dev/loop5p1
-
-losetup -d /dev/loop5
-
-
-truncate -s 7600M disk.img >>>> diminuer la taille du fichier
-
-
-xz -z disk.img
+zip /root/disk.img
