@@ -114,7 +114,7 @@ Le retour doit être :
 
 **Lancer l'utilitaire alsamixer pour régler la carte son**
 
-Uploader printscreen
+![](https://raw.githubusercontent.com/wiki/marcbat/svxlinkmanager/images/AlsaParam.png)
 
 
 **Modifier le banner de login SSH :**
