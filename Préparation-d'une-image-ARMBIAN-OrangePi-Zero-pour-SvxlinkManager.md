@@ -45,7 +45,13 @@ Désactiver le démarrage automatique de svxlink-server :
 
 `systemctl disable svxlink`
 
-**Copier les sons svxlink Français :**
+**Copier les sons svxlink Français : -  À compléter**
+
+Ajouter chemin vers les sons FR
+
+**Copier le fichier Locale.tcl : -  À compléter**
+
+Note pour la doc, déterminer la différence entre le fichier Locale.tcl et local.tcl (déjà présent)
 
 
 **Définir le hostname du serveur :**
