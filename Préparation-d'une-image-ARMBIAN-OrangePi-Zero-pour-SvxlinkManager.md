@@ -182,6 +182,14 @@ Clean des fichiers téléchargés pendant la création de l'image
 
 **Création du fichier img**
 
-dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress
+Depuis une distribution linux (par exemple ubuntu)
+
+Brancher la carte SD préalablement préparée.
+
+(Commande à adapter en fonction du nom de device de la carte SD).
+
+`dd if=/dev/sdb conv=sync,noerror bs=64k of=/root/disk.img status=progress`
 
 zip /root/disk.img
+
+Récupérer le fichier zip créé.
