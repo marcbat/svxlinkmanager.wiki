@@ -49,11 +49,6 @@ Désactiver le démarrage automatique de svxlink-server :
 
 Ajouter chemin vers les sons FR
 
-**Copier le fichier Locale.tcl : -  À compléter**
-
-Note pour la doc, déterminer la différence entre le fichier Locale.tcl et local.tcl (déjà présent)
-
-
 **Définir le hostname du serveur :**
 
 hostnamectl set-hostname SvxlinkManager
