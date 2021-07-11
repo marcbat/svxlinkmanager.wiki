@@ -18,11 +18,9 @@ Pour faire cela, rendez vous sur la page de la dernière [release](https://githu
 Télécharger le fichier svxlinkmanager-x.x.x.img.7z, décompressez le et installer le sur une carte SD. Une carte de 4Gb et suffisante.
 Pour vous y connecter par SSH et root, vous pouvez utiliser le mot de passe SvxlinkManager.
 
-Pour vous connecter à SvxlinkManager, il vous suffit d'utiliser un navigateur et de saisir l'adresse IP de votre svxlink.
+Pour vous connecter à SvxlinkManager, il vous suffit d'utiliser un navigateur et de saisir l'adresse IP de votre SvxlinkManager.
 
-Une fois sur la page de connexion, vous devez utiliser admin@svxlinkmanager.com comme utilisateur et Pa$$w0rd comme mot de passe.
-
-Par défaut, les salons sont configurés avec le call (CH) SVX4LINK H. Vous devez impérativement le changer dans la section Salons.
+Une fois sur la page d'installation, suivez les instructions.
 
 # Accueil <a id="accueil"></a>
 
