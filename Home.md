@@ -13,7 +13,7 @@
 # Installation et premier démarrage <a id="install"></a>
 
 Le plus simple pour tester SvxlinkManager est de télécharger une image clé en main. 
-Pour faire cela, rendez vous sur la page de la dernière [release](https://github.com/marcbat/svxlinkmanager/releases/tag/2.0.0)
+Pour faire cela, rendez vous sur la page de la dernière [release](https://github.com/marcbat/svxlinkmanager/releases/tag/2.3.0)
 
 Télécharger le fichier svxlinkmanager-x.x.x.img.7z, décompressez le et installer le sur une carte SD. Une carte de 4Gb et suffisante.
 Pour vous y connecter par SSH et root, vous pouvez utiliser le mot de passe SvxlinkManager.
