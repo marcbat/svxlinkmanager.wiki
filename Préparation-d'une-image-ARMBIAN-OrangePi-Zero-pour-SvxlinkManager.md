@@ -37,7 +37,7 @@ Lancer les commandes suivantes :
 
 `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 
-`apt-get install svxlink-server alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils mc mlocate` (installation de divers packages nécessaires)
+`apt-get install svxlink-server svxreflector alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils mc mlocate` (installation de divers packages nécessaires)
 
 `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
