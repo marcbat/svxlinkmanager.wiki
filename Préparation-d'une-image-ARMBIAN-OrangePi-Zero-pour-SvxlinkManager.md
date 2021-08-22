@@ -99,6 +99,8 @@ sleep 1
 
 echo in > /sys/class/gpio/gpio2/direction
 
+modprobe snd-aloop
+
 **Lancer et faire la configuration suivante :**
 
 `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
