@@ -2,8 +2,8 @@
 
 # Télécharger l'image armbian
 
-[https://mirrors.netix.net/armbian/dl/orangepizero/archive/](https://mirrors.netix.net/armbian/dl/orangepizero/archive/)
-Image « Orangepizero_bionic_current » (format img.xz compressée)
+[https://armbian.com/boards/orangepizero)
+Image (Ubuntu) « Minimal (CLI) » (format img.xz compressée)
 
 # Graver l’image sur une carte SD
 
@@ -23,12 +23,9 @@ Le mot de passe « root » par défaut de la distribution est « 1234 »
 ### Au premier login plusieurs action vous sont demandées :
 * Choix d’un nouveau mot de passe root 
 * Choisir le Shell par défaut (Bash)
-* [Optionnel] Configurez un autre utilisateur > Ctrl-C pour annuler
+* Configurez un autre utilisateur
+* Suivre l'assistant pour les autres sujets
 
-
-
-Extension du système de fichier si nécessaire (à documenter)
-[https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/](https://saputra.org/threads/how-to-extend-an-ext4-partition-on-debian-using-parted-and-resize2fs-solved.94/)
 
 ## Installation des package, mise à jour de l'OS et customization
 
@@ -37,7 +34,7 @@ Lancer les commandes suivantes :
 
 `apt-get update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 
-`apt-get install svxlink-server svxreflector alsa-firmware-loaders alsa-oss  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui icecast2 darkice wget libzita-alsa-pcmi0 zita-alsa-pcmi-utils mc mlocate ` (installation de divers packages nécessaires)
+`apt-get install svxlink-server svxreflector alsa-firmware-loaders libzita-alsa-pcmi0t64 osspd  alsa-tools-gui  alsa-tools  alsa-utils  alsamixergui icecast2 darkice wget zita-alsa-pcmi-utils mc locate` (installation de divers packages nécessaires)
 
 `apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
 
@@ -54,16 +51,6 @@ Ajouter chemin vers les sons FR
 hostnamectl set-hostname SvxlinkManager
 
 Adapter les entrées du fichier /etc/hosts (changer les entrées orangepizero par SvxlinkManager)
-
-**Configurer le timezone (europe/zurich) :**
-
-`dpkg-reconfigure tzdata`
-
-**Configurer les locales (fr.FR.UTF8) :**
-
-`locale-gen fr_FR.UTF-8`
-
-`update-locale LANG=fr_FR.UTF-8`
 
 ### Configuration OS nécessaire pour la carte SA818 et la carte son
 
@@ -103,7 +90,7 @@ modprobe snd-aloop
 
 **Lancer et faire la configuration suivante :**
 
-`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
+`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, usbhost2, usbhost3
 
 `reboot`
 
@@ -121,6 +108,7 @@ Le retour doit être :
 
 
 **Modifier le banner de login SSH :**
+À corriger...
 
 /etc/update-motd.d/10-armbian-header
 
