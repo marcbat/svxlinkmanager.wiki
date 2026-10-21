@@ -92,7 +92,7 @@ modprobe snd-aloop
 
 **Lancer et faire la configuration suivante :**
 
-`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, usbhost2, usbhost3
+`armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, uart2, usbhost2, usbhost3
 
 Si le menu "Hardware" n'est plus présent dans armbian-config, ajouter ces entrées dans le fichier "/boot/armbianEnv.txt" à la ligne "overlays="
 
