@@ -94,6 +94,8 @@ modprobe snd-aloop
 
 `armbian-config` > entrer dans "System" > "Hardware" > selectioner les options analog-codec, usbhost2, usbhost3
 
+Si le menu "Hardware" n'est plus présent dans armbian-config, ajouter ces entrées dans le fichier "/boot/armbianEnv.txt" à la ligne "overlays="
+
 `reboot`
 
 **Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :**
