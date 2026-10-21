@@ -35,7 +35,6 @@ Lancer les commandes suivantes :
 `apt update` (pour mettre à jour la liste des packages linux disponible dans la distribution)
 
 Installer divers et packages nécessaires
-
 `apt install svxlink-server svxreflector alsa-firmware-loaders libzita-alsa-pcmi0t64 osspd  alsa-tools-gui  alsa-tools alsamixergui icecast2 darkice zita-alsa-pcmi-utils mc locate unzip zip unzip`
 
 `apt upgrade` (pour mettre à jour les packages présents sur la distribution)
