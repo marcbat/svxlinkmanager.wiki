@@ -100,11 +100,11 @@ Si le menu "Hardware" n'est plus présent dans armbian-config, ajouter ces entr�
 
 **Après le reboot, pour vérifier si la carte SA818 est bien configurer il faut lancer la commande suivante :**
 
-`readlink /sys/dev/char/4\:66/device/driver`
+`readlink -f /sys/dev/char/4\:66/device/../../driver`
 
 Le retour doit être :
 
-`../../../../bus/platform/drivers/**dw-apb-uart**`
+`/sys/bus/platform/drivers/**dw-apb-uart**`
 
 **Lancer l'utilitaire alsamixer pour régler la carte son**
 
