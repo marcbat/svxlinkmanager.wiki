@@ -36,9 +36,9 @@ Lancer les commandes suivantes :
 
 Installer divers et packages nécessaires
 
-`apt install svxlink-server svxreflector alsa-firmware-loaders libzita-alsa-pcmi0t64 osspd  alsa-tools-gui  alsa-tools alsamixergui icecast2 darkice zita-alsa-pcmi-utils mc locate unzip zip`
+`apt install svxlink-server svxreflector alsa-firmware-loaders libzita-alsa-pcmi0t64 osspd  alsa-tools-gui  alsa-tools alsamixergui icecast2 darkice zita-alsa-pcmi-utils mc locate unzip zip unzip`
 
-`apt-get upgrade` (pour mettre à jour les packages présents sur la distribution)
+`apt upgrade` (pour mettre à jour les packages présents sur la distribution)
 
 Désactiver le démarrage automatique de svxlink-server :
 
